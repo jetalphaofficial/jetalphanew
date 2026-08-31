@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JetAlpha</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        .logo {
+            width: 140px;
+            height: 140px;
+            border-radius: 20px;
+            object-fit: cover;
+            /* Creates the yellow glowing effect around the logo */
+            box-shadow: 0 0 30px rgba(255, 204, 0, 0.4);
+            border: 1px solid rgba(255, 204, 0, 0.2);
+        }
+        .title {
+            color: #FFD700;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin: 0 0 25px 0;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+        .btn {
+            background: linear-gradient(90deg, #FFE000, #F7B733);
+            color: #000;
+            font-weight: 900;
+            font-size: 16px;
+            padding: 16px 30px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+            width: 85%;
+            margin: 10px auto;
+            display: block;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+        .btn:active {
+            transform: scale(0.95);
+        }
+        .subtitle {
+            color: #FFD700;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin: 30px 0;
+        }
+        .features-box {
+            border: 1px solid #333;
+            border-radius: 20px;
+            padding: 20px;
+            text-align: left;
+            margin-bottom: 30px;
+            background: rgba(20, 20, 20, 0.6);
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 18px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .feature-item:last-child {
+            margin-bottom: 0;
+        }
+        .feature-icon {
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .ad-setup {
+            border: 1px solid #B8860B;
+            color: #B8860B;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 9px;
+            display: inline-block;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .disclaimer {
+            color: #777;
+            font-size: 10px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            padding: 0 5px;
+        }
+        .footer {
+            color: #555;
+            font-size: 10px;
+            letter-spacing: 2px;
+            margin-top: 40px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Logo Section -->
+        <div class="logo-container">
+            <!-- Yahan src="logo.jpeg" diya gaya hai. Jab aap GitHub par logo.jpeg upload karenge, ye auto-fetch ho jayega -->
+            <img src="logo.jpeg" alt="JetAlpha Logo" class="logo">
+        </div>
+
+        <!-- Title -->
+        <h1 class="title">JET ALPHA</h1>
+
+        <!-- Top Button -->
+        <button class="btn" onclick="window.location.href='#'">JOIN NOW</button>
+
+        <!-- Subtitle -->
+        <div class="subtitle">LEARN • ANALYZE • GROW</div>
+
+        <!-- Features Box -->
+        <div class="features-box">
+            <div class="feature-item">
+                <span class="feature-icon">📚</span>
+                <span>Explore Educational Resources</span>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">🧠</span>
+                <span>Develop Analytical Thinking</span>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">📖</span>
+                <span>Learn Through Structured Content</span>
+            </div>
+        </div>
+
+        <!-- Ad Setup Tag -->
+        <div class="ad-setup">AD SETUP BY JETALPHA</div>
+
+        <!-- Disclaimer -->
+        <div class="disclaimer">
+            This community shares educational content to help users understand general concepts and develop analytical thinking. It is intended for learning and informational purposes only and should not be considered financial, investment, betting, or gambling advice.
+        </div>
+
+        <!-- Bottom Button -->
+        <button class="btn" onclick="window.location.href='#'">JOIN NOW</button>
+
+        <!-- Footer -->
+        <div class="footer">
+            © 2026 JET ALPHA
+        </div>
+    </div>
+</body>
+</html>
